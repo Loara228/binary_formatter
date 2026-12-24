@@ -13,6 +13,15 @@ Struct {
 }
 ```
 
+## Установка на Linux
+
+```bash
+# Установка в /usr/local
+sudo make install
+# Или установка в определенную директорию
+make install PREFIX=$HOME/.local
+```
+
 ## Типы данных
 - u8, u16, u32, u64
 - i8, i16, i32, i64
